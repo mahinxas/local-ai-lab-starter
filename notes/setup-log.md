@@ -1,4 +1,6 @@
-# Day 1 log: getting local AI running
+# Setup log: getting local AI running
+
+What happened when I set up local language models on a student laptop in December 2026, including every problem and how I fixed it. These notes became the [setup guide](../docs/01-setup-guide.md).
 
 ## Machine
 MacBook M3, 8 GB RAM, macOS 27.2.1, Python 3.14.3, Ollama 0.40.25
@@ -24,7 +26,7 @@ Prompt: "Explain in three short sentences what a Python list is, for a first yea
 | gemma3:4b | 3.1 GB | 32.1 | 4.8 | 8.0 |
 | qwen3:4b | 2.3 GB | 32.1 | 2.4 | 23.4 |
 
-All four answered this simple question correctly.
+All four answered this simple question correctly. Harder tasks showed big differences: see the [full model comparison](../docs/02-model-comparison.md).
 qwen3 has the same token speed as gemma3 but took about 3x longer overall, because it reasons silently before answering and so generates many more tokens.
 
 ## Manual tests with llama3.2:3b (ollama run --verbose)
@@ -63,11 +65,5 @@ Asked "Why AI is useful?". The answer was well organised but very long for a sim
 6. Links and references from small models are often broken or invented.
 7. On 8 GB, close Chrome and other heavy apps before running a 4B model.
 
-## Idea for exercises
-"Spot the AI's mistakes": give students a model's answer, they run the code and find the errors.
-
-## Still to do today
-- [x] Memory test with gemma3:4b
-- [x] 8B stress test skipped: memory numbers already show 4B is the limit
-- [ ] Activity Monitor screenshot
-- [ ] Push to GitHub
+## From notes to exercises
+The wrong answers above became [exercise 2, Spot the AI's mistakes](../exercises/02-spot-the-ai-mistakes.md): students run the code from a model's answer and find the errors.

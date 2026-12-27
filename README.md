@@ -53,7 +53,7 @@ All tests run at temperature 0 with a fixed seed, and each prompt is a fresh req
 | Model comparison: 4 models, 10 tasks (9 auto graded, 1 judged by hand) | [docs/02-model-comparison.md](docs/02-model-comparison.md), [results/eval_results.md](results/eval_results.md) |
 | AI assisted development workflow (define, plan, code, test, iterate) | [docs/03-ai-dev-workflow.md](docs/03-ai-dev-workflow.md) |
 | Five student exercises | [exercises/](exercises/README.md) |
-| Setup notes as they happened | [notes/day1-log.md](notes/day1-log.md) |
+| Setup notes as they happened | [notes/setup-log.md](notes/setup-log.md) |
 
 ## Scripts
 
