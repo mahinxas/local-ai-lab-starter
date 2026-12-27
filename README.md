@@ -75,8 +75,3 @@ This repo runs Ollama on one laptop for one user. That is the right start: setup
 | Many students or a company project at the same time, on an NVIDIA GPU server | vLLM, which handles many parallel requests far better than Ollama |
 
 Ollama and vLLM both offer an OpenAI compatible API, so code written against this repo can move to a lab server by changing one URL. The right choice depends on hardware and the number of users at once, which I would measure before deciding.
-
-## Next steps
-
-* Repeat the comparison on a 16 GB machine with 7B to 14B models
-* Add Windows setup notes
