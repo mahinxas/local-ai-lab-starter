@@ -3,7 +3,7 @@ check_setup.py
 
 Checks that Ollama is running, lists the models you have pulled,
 and runs one short timed test on each model so you can record
-speed (tokens per second) in your Day 1 notes.
+speed (tokens per second) in your notes.
 
 Uses only the Python standard library. Run it with:
 
@@ -108,7 +108,7 @@ def main():
         print("  answer:", r.get("response", "").strip().replace("\n", " ")[:300], "\n")
         rows.append((name, f"{tps:.1f}", f"{load_s:.1f}", f"{total:.1f}"))
 
-    print("=== Copy this table into notes/day1-log.md ===\n")
+    print("=== Results (Markdown table) ===\n")
     print("| Model | Tokens/s | Load time (s) | Total time (s) |")
     print("|---|---|---|---|")
     for row in rows:
