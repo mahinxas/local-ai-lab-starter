@@ -79,5 +79,4 @@ Ollama and vLLM both offer an OpenAI compatible API, so code written against thi
 ## Next steps
 
 * Repeat the comparison on a 16 GB machine with 7B to 14B models
-* Connect FairPrompt (my thesis project) to a local model and compare it with Gemini
 * Add Windows setup notes
