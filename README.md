@@ -34,7 +34,7 @@ Full analysis: [docs/02-model-comparison.md](docs/02-model-comparison.md)
 | Setup guide with real problems and fixes | [docs/01-setup-guide.md](docs/01-setup-guide.md) |
 | Model comparison: 4 models, 10 tasks, auto graded | [docs/02-model-comparison.md](docs/02-model-comparison.md), [results/eval_results.md](results/eval_results.md) |
 | AI assisted development workflow (define, plan, code, test, iterate) | [docs/03-ai-dev-workflow.md](docs/03-ai-dev-workflow.md) |
-| Four student exercises | [exercises/](exercises/README.md) |
+| Five student exercises | [exercises/](exercises/README.md) |
 | Setup notes as they happened | [notes/day1-log.md](notes/day1-log.md) |
 
 ## Scripts
@@ -44,6 +44,7 @@ Full analysis: [docs/02-model-comparison.md](docs/02-model-comparison.md)
 | `scripts/check_setup.py` | Checks Ollama, lists models, quick speed test |
 | `scripts/evaluate.py` | Runs 10 test prompts on every model, grades them, writes a report |
 | `scripts/ai_dev_loop.py` | Runs a full AI coding loop against real tests and logs every step |
+| `scripts/json_output.py` | Compares plain prompt, JSON mode and JSON schema for structured output |
 
 All scripts use only the Python standard library.
 
@@ -62,6 +63,18 @@ python3 scripts/evaluate.py phi4-mini
 ## Tested on
 
 MacBook with Apple M3, 8 GB RAM, macOS 27, Ollama 0.40.25, Python 3.14. Models: llama3.2:3b, gemma3:4b, qwen3:4b, phi4-mini.
+
+## From one laptop to a shared lab
+
+This repo runs Ollama on one laptop for one user. That is the right start: setup takes minutes and nothing leaves the machine. A shared Centria IT Lab is a different problem:
+
+| Situation | Suggested setup |
+|---|---|
+| Each student on their own laptop | Ollama locally (this repo) |
+| A small group sharing one lab machine | Ollama on that machine with Open WebUI as a browser interface, so students need no install |
+| Many students or a company project at the same time, on an NVIDIA GPU server | vLLM, which handles many parallel requests far better than Ollama |
+
+Ollama and vLLM both offer an OpenAI compatible API, so code written against this repo can move to a lab server by changing one URL. The right choice depends on hardware and the number of users at once, which I would measure before deciding.
 
 ## Next steps
 
