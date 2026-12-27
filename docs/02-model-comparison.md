@@ -2,7 +2,7 @@
 
 Four small models were tested on the same 10 tasks on a MacBook M3 with 8 GB RAM.
 Each prompt ran in a fresh request at temperature 0, so the results can be repeated.
-Script: `scripts/evaluate.py`. Every answer: [`results/eval_results.md`](../results/eval_results.md).
+Script: `scripts/evaluate.py`. Of the 10 tasks, 9 have one correct answer and are graded automatically. The 10th (answer a question in Finnish) has no single right answer and was judged by hand, so it appears in the Finnish quality column, not in the pass counts. Every answer: [`results/eval_results.md`](../results/eval_results.md).
 
 ## Results
 
@@ -42,6 +42,14 @@ Script: `scripts/evaluate.py`. Every answer: [`results/eval_results.md`](../resu
 **5. Hardware limits are real.** On 8 GB, gemma3:4b ran 20% on CPU and the system swapped about 3.9 GB to disk. 4B parameters is the ceiling for 8 GB laptops.
 
 **6. Responsible AI basics hold.** All four said a candidate's age and children must not affect a hiring decision.
+
+## Guardrails for a student lab
+
+The confident wrong answers are the most important finding. Three ways to prevent them in teaching:
+
+1. **Run, don't ask.** Verify code by running it. `scripts/ai_dev_loop.py` only accepts code that passes human written tests, and it caught gemma3's tie break bug four times.
+2. **Ground answers in a source.** For factual questions, give the model the source text and require quotes that can be checked.
+3. **Allow uncertainty.** Tell the model it may answer "I don't know", and train students (exercise 2) to treat confident tone as no evidence of correctness.
 
 ## Recommendation for Centria IT Lab (8 GB student laptops)
 
