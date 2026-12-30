@@ -29,7 +29,7 @@ Full analysis: [docs/02-model-comparison.md](docs/02-model-comparison.md)
 
 ### How a student lab can guard against confident wrong answers
 
-* **Run, don't ask** (built in). Students check code by running it, not by asking the model what it does. `scripts/ai_dev_loop.py` only accepts code that passes human written tests.
+* **Run, don't ask** (built in). Students check code by running it, not by asking the model what it does. `scripts/ai_dev_loop.py` only accepts code that passes a fixed set of tests. The scripts and tests were written with AI help.
 * **Ground answers in a source** (recommended). For facts, give the model the text it should answer from and require it to quote it, then check the quote exists.
 * **Allow uncertainty** (recommended). Lab prompts should tell the model it may say "I don't know". Exercise 2 already trains students to spot answers that sound sure but are wrong.
 
